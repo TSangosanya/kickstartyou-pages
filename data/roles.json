@@ -1,6 +1,93 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-11-30",
  "roles": [
+  {
+   "company": "JD.com",
+   "role": "Logistics Operations Graduate 2027",
+   "location": "Coventry",
+   "closing": null,
+   "sector": "Other",
+   "note": "Needs a degree in logistics, supply chain, business or a related subject.",
+   "link": "https://www.brightnetwork.co.uk/graduate-jobs/jdcom/logistics-operations-graduate-coventry-2027-asri",
+   "added": "2026-11-30"
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "role": "Channel Sales Graduate",
+   "location": "Winnersh",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Needs a 2:1 degree (finished or due).",
+   "link": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Channel-Sales-Graduate_1216765",
+   "added": "2026-11-30"
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "role": "Channel Sales Partner - Graduate",
+   "location": "Winnersh",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Needs a 2:1 degree (finished or due).",
+   "link": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Channel-Sales-Partner---Graduate_1216757",
+   "added": "2026-11-30"
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "role": "Graduate Solutions Business Manager",
+   "location": "Winnersh",
+   "closing": null,
+   "sector": "Tech and data",
+   "link": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Graduate-Solutions-Business-Manager_1216762",
+   "added": "2026-11-30"
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "role": "Channel Sales Graduate",
+   "location": "London",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Needs a 2:1 degree (finished or due).",
+   "link": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/London-London/Channel-Sales-Graduate_1216770",
+   "added": "2026-11-30"
+  },
+  {
+   "company": "Freetrade",
+   "role": "Junior iOS Engineer",
+   "location": "London",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Asks for some iOS experience; university or personal projects count.",
+   "link": "https://jobs.ashbyhq.com/freetrade/a9d99b17-bd4f-4151-bd36-b269e718bbc8",
+   "added": "2026-11-30"
+  },
+  {
+   "company": "Havas Lynx",
+   "role": "Marketing Executive 2027",
+   "location": "Manchester",
+   "closing": "2026-12-04",
+   "sector": "Other",
+   "note": "Asks for experience or interest in communications.",
+   "link": "https://www.brightnetwork.co.uk/graduate-jobs/havas-uk/marketing-executive-manchester-2027-asu6",
+   "added": "2026-11-30"
+  },
+  {
+   "company": "Gallagher",
+   "role": "Gallagher Rise - ALM Analyst",
+   "location": "London",
+   "closing": "2026-12-04",
+   "sector": "Finance and banking",
+   "link": "https://ukjobs-ajg.icims.com/jobs/61529/gallagher-rise---alm-analyst/job",
+   "added": "2026-11-30"
+  },
+  {
+   "company": "Gallagher",
+   "role": "Gallagher Rise - Graduate Analyst, Equity Manager Research",
+   "location": "London",
+   "closing": "2026-12-04",
+   "sector": "Finance and banking",
+   "link": "https://ukjobs-ajg.icims.com/jobs/63135/gallagher-rise---graduate--analyst%2c-equity-manager-research/job",
+   "added": "2026-11-30"
+  },
   {
    "company": "Capula",
    "role": "2027 Technology Graduate Programme",
@@ -166,6 +253,7 @@
    "closing": null,
    "sector": "Finance and banking",
    "note": "2:1 in law, finance or economics.",
+   "closed": true,
    "link": "https://jobs.ashbyhq.com/trading212/40438fde-df2e-4eb4-84fe-67b7223d3f8e",
    "added": "2026-11-19"
   },
