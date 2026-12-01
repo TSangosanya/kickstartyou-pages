@@ -177,6 +177,7 @@
    "location": "London",
    "closing": null,
    "sector": "Engineering and energy",
+   "closed": true,
    "link": "https://helsing.ai/jobs/5035173101?gh_jid=5035173101",
    "added": "2026-11-22"
   },
