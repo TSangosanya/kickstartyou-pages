@@ -328,6 +328,73 @@
    "sourceUrl": "https://www.gov.uk/government/publications/talent-routes-review",
    "alsoName": "gov.uk: Covering letter from the Migration Advisory Committee chair",
    "alsoUrl": "https://www.gov.uk/government/publications/talent-routes-review/covering-letter-from-dr-madeleine-sumption-to-the-home-secretary-review-of-talent-routes"
+  },
+  {
+   "id": "sponsor-licences-revoked-check-employer",
+   "date": "2026-12-03",
+   "publish": "2026-12-10",
+   "topic": "Visa news",
+   "icon": "briefcase",
+   "image": "images/news/sponsor-licences-revoked-check-employer.png",
+   "headline": "5,194 sponsor licences revoked: how to check an employer",
+   "seoTitle": "Sponsor licences revoked rise to 5,194",
+   "description": "5,194 Skilled Worker sponsor licences were revoked in the year to September 2026. Here is how to check the official register of licensed sponsors.",
+   "summary": "Sponsor licences revoked rose to 5,194, up from 1,856 the year before. Here is how to check the official register before you apply.",
+   "intro": "If you are applying for jobs that need a sponsor, these new figures are worth knowing about. The Home Office says 5,194 Skilled Worker sponsor licences were revoked in the year to September 2026, up from 1,856 the year before.",
+   "sections": [
+    {
+     "h": "What the figures show",
+     "p": [
+      "The Home Office published its latest immigration figures on 26 November 2026. They cover the year to September 2026."
+     ],
+     "list": [
+      "5,194 Skilled Worker sponsor licences were revoked, compared with 1,856 the year before.",
+      "56,521 Skilled Worker visas were granted, 27% fewer than the year before.",
+      "Of these, 25,046 went to main applicants, down 29%.",
+      "Over 100 jobs could no longer be sponsored from 22 July 2025, which the Home Office says led to fewer Skilled Worker applications and grants."
+     ]
+    },
+    {
+     "h": "Why this matters when you apply",
+     "p": [
+      "A sponsor licence is what lets an employer hire someone on the Skilled Worker visa. An employer that had a licence last year may not have one now, so an old list or an old job post can be out of date. Checking the official register before you apply can save you time, and helps you focus on employers who hold a licence today."
+     ]
+    },
+    {
+     "h": "How to check an employer",
+     "p": [
+      "The government keeps a list of organisations licensed to sponsor workers. It is called the Register of licensed sponsors: workers, and it is on gov.uk."
+     ],
+     "list": [
+      "Open the register page on gov.uk.",
+      "Choose View online, or download the list as a spreadsheet (a CSV file).",
+      "Search for the employer's name.",
+      "Check the category of workers they are licensed to sponsor and their sponsorship rating, which the list also shows."
+     ]
+    },
+    {
+     "h": "How up to date it is",
+     "p": [
+      "The register is updated on most working days. The latest update was on 1 December 2026, so it is worth checking close to when you apply."
+     ]
+    },
+    {
+     "h": "Where graduates fit in",
+     "p": [
+      "The same figures show that study is still a common path into work. Of the people given more time in the UK on a work visa in 2025, 40% had held a study visa before. The Home Office says most of them moved from a Student visa to the Graduate visa."
+     ]
+    },
+    {
+     "h": "Where to check",
+     "p": [
+      "Every role on the [KickStartYou tracker](/roles/) is checked against the register before we share it. You can still check an employer yourself on gov.uk at any time."
+     ]
+    }
+   ],
+   "sourceName": "gov.uk: Immigration statistics, work (year ending September 2026)",
+   "sourceUrl": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/why-do-people-come-to-the-uk-work",
+   "alsoName": "gov.uk: Register of licensed sponsors: workers",
+   "alsoUrl": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers"
   }
  ]
 }
