@@ -14,6 +14,7 @@ assets/news.js only shows those, so a story's card never appears before its page
 import datetime
 import html
 import json
+import re
 import shutil
 import sys
 import urllib.parse
@@ -41,11 +42,19 @@ def pretty(iso):
     return f'{d.day} {d:%B %Y}'
 
 
+SITE_LINK = re.compile(r'\[([^\[\]]+)\]\((/[a-z0-9/-]*)\)')
+
+
+def text(t):
+    # Plain text, plus links to KickStartYou's own pages only, written as [words](/roles/).
+    return SITE_LINK.sub(lambda m: f'<a href="../..{m.group(2)}">{m.group(1)}</a>', e(t))
+
+
 def section(s):
     out = [f'<h2>{e(s["h"])}</h2>']
-    out += [f'<p>{e(p)}</p>' for p in s.get('p', [])]
+    out += [f'<p>{text(p)}</p>' for p in s.get('p', [])]
     if s.get('list'):
-        out.append('<ul>' + ''.join(f'<li>{e(i)}</li>' for i in s['list']) + '</ul>')
+        out.append('<ul>' + ''.join(f'<li>{text(i)}</li>' for i in s['list']) + '</ul>')
     return '\n'.join(out)
 
 
