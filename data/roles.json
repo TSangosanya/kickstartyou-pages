@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-03",
  "roles": [
   {
    "company": "JD.com",
@@ -33,6 +33,15 @@
   },
   {
    "company": "Hewlett Packard Enterprise",
+   "role": "Pre-Sales Graduate",
+   "location": "Winnersh or Manchester",
+   "closing": null,
+   "sector": "Tech and data",
+   "link": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Pre-Sales-Graduate_1216735",
+   "added": "2026-12-03"
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
    "role": "Graduate Solutions Business Manager",
    "location": "Winnersh",
    "closing": null,
@@ -51,6 +60,25 @@
    "added": "2026-11-30"
   },
   {
+   "company": "Xeinadin",
+   "role": "Graduate Audit Trainee - Sutton",
+   "location": "Sutton",
+   "closing": null,
+   "sector": "Consulting and accounting",
+   "note": "Needs a 2:1 degree and three B grades at A level.",
+   "link": "https://xeinadin.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN2565",
+   "added": "2026-12-03"
+  },
+  {
+   "company": "Third Bridge",
+   "role": "Research Associate, Trend Trackers",
+   "location": "London",
+   "closing": null,
+   "sector": "Other",
+   "link": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/5042772101",
+   "added": "2026-12-03"
+  },
+  {
    "company": "Freetrade",
    "role": "Junior iOS Engineer",
    "location": "London",
@@ -59,6 +87,16 @@
    "note": "Asks for some iOS experience; university or personal projects count.",
    "link": "https://jobs.ashbyhq.com/freetrade/a9d99b17-bd4f-4151-bd36-b269e718bbc8",
    "added": "2026-11-30"
+  },
+  {
+   "company": "Halma",
+   "role": "Catalyst Programme Graduate Trainee (UK)",
+   "location": "Amersham",
+   "closing": null,
+   "sector": "Engineering and energy",
+   "note": "Needs a technical, engineering or science degree. Asks for right to work in the UK at the start.",
+   "link": "https://www.halma.com/careers/halma/halma-catalyst-programme-graduate-trainee-uk-jr26-000946",
+   "added": "2026-12-03"
   },
   {
    "company": "Havas Lynx",
