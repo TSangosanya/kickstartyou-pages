@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-07",
  "roles": [
+  {
+   "company": "Legal & General",
+   "role": "Graduate - Responsible Investment Programme - London - 2027",
+   "location": "London",
+   "closing": null,
+   "sector": "Finance and banking",
+   "note": "Needs a 2:1, achieved or predicted, in any subject.",
+   "link": "https://www.efinancialcareers.co.uk/jobs-UK-London-Graduate_-_Responsible_Investment_Programme_-_London_-_2027.id25058593",
+   "added": "2026-12-07"
+  },
+  {
+   "company": "Legal & General",
+   "role": "Graduate - Investment Programme - London - 2027",
+   "location": "London",
+   "closing": null,
+   "sector": "Finance and banking",
+   "link": "https://www.efinancialcareers.co.uk/jobs-UK-London-Graduate_-_Investment_Programme_-_London_-_2027.id25055432",
+   "added": "2026-12-07"
+  },
+  {
+   "company": "Legal & General",
+   "role": "Graduate - Marketing Programme - London - 2027",
+   "location": "London",
+   "closing": null,
+   "sector": "Finance and banking",
+   "link": "https://careers.legalandgeneral.com/job/graduate-marketing-programme-london-2027-in-london-jid-9450",
+   "added": "2026-12-07"
+  },
+  {
+   "company": "KPMG",
+   "role": "2027 Tax Graduate Programme (London)",
+   "location": "London",
+   "closing": "2026-12-17",
+   "sector": "Consulting and accounting",
+   "note": "Choose London when you apply.",
+   "link": "https://www.kpmgcareers.co.uk/search/vacancies/?intakeType=Student&searchText=Tax",
+   "added": "2026-12-07"
+  },
   {
    "company": "JD.com",
    "role": "Logistics Operations Graduate 2027",
@@ -75,6 +113,7 @@
    "location": "London",
    "closing": null,
    "sector": "Other",
+   "closed": true,
    "link": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/5042772101",
    "added": "2026-12-03"
   },
