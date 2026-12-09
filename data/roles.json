@@ -1388,6 +1388,7 @@
    "closing": "2026-12-11",
    "sector": "Finance and banking",
    "note": "For students graduating Dec 2027 to Jun 2028.",
+   "closed": true,
    "link": "https://job-boards.greenhouse.io/virtu/jobs/8746197002"
   },
   {
@@ -1425,6 +1426,7 @@
    "closing": "2026-12-11",
    "sector": "Tech and data",
    "note": "For students graduating Dec 2027 to Jun 2028.",
+   "closed": true,
    "link": "https://job-boards.greenhouse.io/virtu/jobs/8745933002"
   },
   {

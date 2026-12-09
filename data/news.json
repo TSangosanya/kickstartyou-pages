@@ -395,6 +395,87 @@
    "sourceUrl": "https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/why-do-people-come-to-the-uk-work",
    "alsoName": "gov.uk: Register of licensed sponsors: workers",
    "alsoUrl": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers"
-  }
- ]
+  },
+ {
+  "id": "university-loses-student-sponsor-licence",
+  "date": "2026-12-10",
+  "publish": "2026-12-10",
+  "topic": "Visa news",
+  "icon": "passport",
+  "image": "images/news/university-loses-student-sponsor-licence.png",
+  "headline": "Buckinghamshire New University loses its student sponsor licence",
+  "seoTitle": "University loses student sponsor licence",
+  "description": "Buckinghamshire New University's licence to sponsor international students was revoked on 3 December. What it means for students, and what hasn't changed.",
+  "summary": "The Home Office has taken away Buckinghamshire New University's licence to sponsor international students. Here's what it means for students there.",
+  "intro": "If you're an international student in the UK, or choosing where to study, this one is worth knowing. On 3 December the Home Office revoked Buckinghamshire New University's licence to sponsor international students.",
+  "sections": [
+   {
+    "h": "What's happened",
+    "p": [
+     "A university needs a sponsor licence from the Home Office to sponsor students on a Student visa. Each year the Home Office checks how sponsors are doing. One of the checks is course completion: at least 85% of sponsored students must finish their course.",
+     "Buckinghamshire New University's rate was 73%, so more than 1 in 4 of its sponsored students did not complete. A recent compliance visit also found weaknesses in how the university monitored attendance and kept records.",
+     "The Home Office says the decision is because the university did not meet the terms of its licence, not because of anything its students did."
+    ]
+   },
+   {
+    "h": "Who it affects",
+    "p": [
+     "This affects international students the university sponsors on a Student visa. The Home Office says they will not have to stop studying straight away, and many can finish their courses. The university will contact affected students directly.",
+     "A government taskforce has been set up to support them. It is working with the Office for Students, the university and other universities, and this includes offers to carry on studying at another university."
+    ]
+   },
+   {
+    "h": "If you were planning to apply for a Graduate visa",
+    "p": [
+     "gov.uk's guide for students whose university loses its sponsor licence explains how this works for the Graduate visa:"
+    ],
+    "list": [
+     "You can't get a Graduate visa if your university loses its licence before you apply. This includes if you'd already finished your course, or were allowed to carry on studying for a limited time.",
+     "If you applied for a Graduate visa before the university lost its licence, your application is looked at based on your own circumstances and the rules that apply to it.",
+     "If you move to another university and finish your course there, you may be able to get a Graduate visa.",
+     "To get a Graduate visa, your university must have a \"track record of compliance\". You can check this with your university."
+    ]
+   },
+   {
+    "h": "If your Student visa is cancelled",
+    "p": [
+     "The same guide explains that a university may let some students keep studying for a limited time. This is called \"teach-out\", and the university tells you how long it lasts. If your visa is cancelled before you finish your course:"
+    ],
+    "list": [
+     "You have 60 days to find a new sponsor and apply for a new visa, or less if your visa had less than 60 days left.",
+     "You'll need a new Confirmation of Acceptance for Studies (CAS) from the new university.",
+     "You'll need to pay the visa fee and the healthcare surcharge again."
+    ]
+   },
+   {
+    "h": "What hasn't changed",
+    "list": [
+     "Home students are not affected.",
+     "International students who aren't sponsored by the university are not affected.",
+     "The university's separate licence to sponsor workers is not affected."
+    ]
+   },
+   {
+    "h": "The rules are getting stricter",
+    "p": [
+     "The university was checked under the rules in place before June 2026. Since then, the Home Office has made them tighter, and a traffic light rating system for universities is due next year."
+    ],
+    "list": [
+     "From June 2026: at least 95% of sponsored students must enrol on their course (up from 90%), and visa refusals must be under 5% (down from 10%).",
+     "From June 2027: at least 90% must finish their course (up from 85%)."
+    ]
+   },
+   {
+    "h": "Where to check",
+    "p": [
+     "If you need a new sponsor, the Home Office says to speak to your university first."
+    ]
+   }
+  ],
+  "sourceName": "gov.uk: Buckinghamshire New University's student sponsor licence revoked",
+  "sourceUrl": "https://www.gov.uk/government/news/buckinghamshire-new-universitys-student-sponsor-licence-revoked",
+  "alsoName": "gov.uk: Students: if your education provider loses its sponsor licence",
+  "alsoUrl": "https://www.gov.uk/student-sponsor-loses-licence/if-your-sponsor-loses-its-licence"
+ }
+]
 }
