@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-10",
  "roles": [
+  {
+   "company": "Allianz",
+   "role": "Pricing Graduate 2027",
+   "location": "Guildford or London",
+   "closing": "2027-01-31",
+   "sector": "Finance and banking",
+   "link": "https://www.brightnetwork.co.uk/graduate-jobs/allianz/pricing-graduate-2027",
+   "added": "2026-12-10"
+  },
   {
    "company": "Legal & General",
    "role": "Graduate - Responsible Investment Programme - London - 2027",
@@ -136,6 +145,7 @@
    "closing": null,
    "sector": "Engineering and energy",
    "note": "Needs a technical, engineering or science degree. Asks for right to work in the UK at the start.",
+   "closed": true,
    "link": "https://www.halma.com/careers/halma/halma-catalyst-programme-graduate-trainee-uk-jr26-000946",
    "added": "2026-12-03"
   },
