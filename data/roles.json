@@ -1202,6 +1202,7 @@
    "location": "London",
    "closing": null,
    "sector": "Finance and banking",
+   "closed": true,
    "link": "https://www.jumptrading.com/hr/job?gh_jid=8050796"
   },
   {
@@ -1345,6 +1346,7 @@
    "location": "London",
    "closing": null,
    "sector": "Tech and data",
+   "closed": true,
    "link": "https://job-boards.greenhouse.io/scaleai/jobs/4730862005"
   },
   {
@@ -1380,6 +1382,7 @@
    "location": "London",
    "closing": null,
    "sector": "Finance and banking",
+   "closed": true,
    "link": "https://www.jumptrading.com/hr/job?gh_jid=8010307"
   },
   {
