@@ -1,6 +1,399 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-18",
  "roles": [
+  {
+   "company": "MHA",
+   "role": "Tax Associate ATT/CTA (Graduate) - April 2027",
+   "location": "Leicester",
+   "closing": null,
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/tax-associate-attcta-graduate-leicester-april-2027-leicester-2974"
+  },
+  {
+   "company": "MHA",
+   "role": "Accounts Junior ACA (Graduate Scheme) - April 2027",
+   "location": "Colchester",
+   "closing": null,
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/accounts-junior-aca-graduate-scheme-colchester-april-2027-colchester-3004"
+  },
+  {
+   "company": "MHA",
+   "role": "Corporate Tax Associate ATT/CTA (Graduate Scheme) - September 2027",
+   "location": "Aberdeen",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/corporate-tax-associate-attcta-graduate-scheme-aberdeen-september-2027-aberdeen-2887"
+  },
+  {
+   "company": "MHA",
+   "role": "Audit Junior ACA (Graduate Scheme) - September 2027",
+   "location": "Swansea",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/audit-junior-aca-graduate-scheme-swansea-september-2027-swansea-2916"
+  },
+  {
+   "company": "MHA",
+   "role": "Corporate Tax Associate ATT/CTA (Graduate) - September 2027",
+   "location": "Swansea",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/corporate-tax-associate-attcta-graduate-swansea-september-2027-swansea-2984"
+  },
+  {
+   "company": "MHA",
+   "role": "Tax Associate ATT/CTA (Graduate Scheme) - September 2027",
+   "location": "Peterborough",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/tax-associate-attcta-graduate-scheme-peterborough-september-2027-peterborough-2939"
+  },
+  {
+   "company": "MHA",
+   "role": "Audit Junior ACA (Graduate Scheme) - April 2027",
+   "location": "Gatwick",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/audit-junior-aca-graduate-scheme-gatwick-april-2027-gatwick-2949"
+  },
+  {
+   "company": "MHA",
+   "role": "Audit Junior ACA (Graduate Scheme) - September 2027",
+   "location": "Gatwick",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/audit-junior-aca-graduate-scheme-gatwick-september-2027-gatwick-2947"
+  },
+  {
+   "company": "MHA",
+   "role": "Valuations Analyst ACA (Graduate Scheme) - September 2027",
+   "location": "Thames Valley",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/valuations-analyst-graduate-scheme-aca-thames-valley-september-2027-thames-valley-3017"
+  },
+  {
+   "company": "MHA",
+   "role": "Tax Associate ATT/CTA (Graduate Scheme) - April 2027",
+   "location": "Thames Valley",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/tax-associate-attcta-graduate-scheme-thames-valley-april-2027-thames-valley-2884"
+  },
+  {
+   "company": "MHA",
+   "role": "Tax Associate ATT/CTA (Graduate Scheme) - September 2027",
+   "location": "Thames Valley",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/tax-associate-attcta-graduate-scheme-thames-valley-september-2027-thames-valley-2865"
+  },
+  {
+   "company": "MHA",
+   "role": "Audit Junior ACA (Graduate Scheme) - April 2027",
+   "location": "Thames Valley",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/audit-junior-aca-graduate-scheme-thames-valley-april-2027-thames-valley-2862"
+  },
+  {
+   "company": "MHA",
+   "role": "Audit Junior ACA (Graduate Scheme) - September 2027",
+   "location": "Thames Valley",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/audit-junior-aca-graduate-scheme-thames-valley-september-2027-thames-valley-2861"
+  },
+  {
+   "company": "MHA",
+   "role": "Corporate Tax Associate ACA/CTA (Graduate Scheme) - September 2027",
+   "location": "Kings Hill (Kent)",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/corporate-tax-associate-acacta-graduate-scheme-kent-september-2027-maidstone-2961"
+  },
+  {
+   "company": "MHA",
+   "role": "Private Client Tax ATT/CTA (Graduate Scheme) - April 2027",
+   "location": "Kings Hill (Kent)",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/private-client-tax-attcta-graduate-scheme-kent-april-2027-maidstone-3023"
+  },
+  {
+   "company": "MHA",
+   "role": "Indirect Tax Associate ATT/CTA (Graduate Scheme) - April 2027",
+   "location": "Kings Hill (Kent)",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/indirect-tax-associate-attcta-graduate-scheme-kent-april-2027-maidstone-3022"
+  },
+  {
+   "company": "MHA",
+   "role": "Indirect Tax Associate ATT/CTA (Graduate Scheme) - September 2027",
+   "location": "Kings Hill (Kent)",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/indirect-tax-associate-attcta-graduate-scheme-kent-september-2027-maidstone-2967"
+  },
+  {
+   "company": "MHA",
+   "role": "Audit Junior ACA (Graduate Scheme) - April 2027",
+   "location": "Kings Hill (Kent)",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/audit-junior-aca-graduate-scheme-kent-april-2027-maidstone-2957"
+  },
+  {
+   "company": "MHA",
+   "role": "Audit Junior ACA (Graduate Scheme) - September 2027",
+   "location": "Kings Hill (Kent)",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/audit-junior-aca-graduate-scheme-kent-september-2027-maidstone-2956"
+  },
+  {
+   "company": "MHA",
+   "role": "Accounts Healthcare Junior ACA (Graduate Scheme) - September 2027",
+   "location": "Kings Hill (Kent)",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/accounts-healthcare-junior-aca-graduate-scheme-kent-september-2027-maidstone-3026"
+  },
+  {
+   "company": "MHA",
+   "role": "Corporate Tax ATT/CTA (Graduate Scheme) - September 2027",
+   "location": "Preston",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/corporate-tax-attcta-graduate-scheme-preston-september-2027-preston-2917"
+  },
+  {
+   "company": "MHA",
+   "role": "Accounts Junior ACA (Graduate Scheme) - September 2027",
+   "location": "Preston",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/accounts-junior-aca-graduate-scheme-preston-september-2027-preston-3034"
+  },
+  {
+   "company": "MHA",
+   "role": "Audit Junior ACA (Graduate Scheme) - September 2027",
+   "location": "Preston",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/audit-junior-aca-graduate-scheme-preston-september-2027-preston-2909"
+  },
+  {
+   "company": "MHA",
+   "role": "Audit Junior ACA (Graduate Scheme) - September 2027",
+   "location": "Lancaster",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/audit-junior-aca-graduate-scheme-lancaster-september-2027-lancaster-2913"
+  },
+  {
+   "company": "MHA",
+   "role": "Corporate Tax Associate ATT/CTA (Graduate Scheme) - September 2027",
+   "location": "Milton Keynes",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/corporate-tax-associate-attcta-graduate-scheme-milton-keynes-september-2027-milton-keynes-2950"
+  },
+  {
+   "company": "MHA",
+   "role": "Indirect Tax Associate (Graduate Scheme)",
+   "location": "Milton Keynes",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/indirect-tax-associate-graduate-scheme-milton-keynes-milton-keynes-3040"
+  },
+  {
+   "company": "MHA",
+   "role": "Audit Junior ACA (Graduate Scheme) - September 2027",
+   "location": "Milton Keynes",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/audit-junior-aca-graduate-scheme-milton-keynes-september-2027-milton-keynes-2951"
+  },
+  {
+   "company": "MHA",
+   "role": "Audit Junior ACA (Graduate Scheme) - September 2027",
+   "location": "Peterborough",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/audit-junior-aca-graduate-scheme-peterborough-september-2027-start-peterborough-2941"
+  },
+  {
+   "company": "MHA",
+   "role": "Audit Junior ACA (Graduate Scheme) - September 2027",
+   "location": "Leicester",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/audit-junior-aca-graduate-scheme-leicester-september-2027-leicester-2966"
+  },
+  {
+   "company": "MHA",
+   "role": "Audit Junior ACA (Graduate Scheme) - September 2027",
+   "location": "Cardiff",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/audit-junior-aca-graduate-scheme-cardiff-september-2027-cardiff-2915"
+  },
+  {
+   "company": "MHA",
+   "role": "Audit Junior ACA (Graduate Scheme) - September 2027",
+   "location": "Liverpool",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/audit-junior-aca-graduate-scheme-liverpool-september-2027-liverpool-2912"
+  },
+  {
+   "company": "MHA",
+   "role": "Tax Associate ATT/CTA (Graduate) - September 2027",
+   "location": "Birmingham",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/tax-associate-attcta-graduate-birmingham-september-2027-birmingham-2973"
+  },
+  {
+   "company": "MHA",
+   "role": "Audit Junior ACA (Graduate Scheme) - September 2027",
+   "location": "Birmingham",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/audit-junior-aca-graduate-scheme-birmingham-september-2027-birmingham-2971"
+  },
+  {
+   "company": "MHA",
+   "role": "Human Capital Advisory Tax Associate ATT/CTA (Graduate Scheme) - September 2027",
+   "location": "Manchester",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/human-capital-advisory-tax-associate-attcta-graduate-scheme-manchester-september-2027-manchester-3041"
+  },
+  {
+   "company": "MHA",
+   "role": "Private Client Tax ACA/CTA (Graduate Scheme) - September 2027",
+   "location": "London",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/private-client-tax-acacta-graduate-scheme-london-september-2027-london-2927"
+  },
+  {
+   "company": "MHA",
+   "role": "Audit Junior ACA (Graduate Scheme) - September 2027",
+   "location": "Manchester",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/audit-junior-aca-graduate-scheme-manchester-september-2027-manchester-2911",
+   "added": "2026-12-18"
+  },
+  {
+   "company": "MHA",
+   "role": "Human Capital Advisory Tax Associate ATT/CTA (Graduate Scheme) - September 2027",
+   "location": "London",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/human-capital-advisory-tax-associate-attcta-graduate-scheme-london-september-2027-london-3021",
+   "added": "2026-12-18"
+  },
+  {
+   "company": "MHA",
+   "role": "R&D Tax Associate ATT/CTA (Graduate Scheme) - September 2027",
+   "location": "London",
+   "closing": "2027-01-11",
+   "sector": "Consulting and accounting",
+   "note": "2:1 degree and 112 UCAS points.",
+   "link": "https://www.mha.co.uk/careers/vacancies/rd-tax-associate-attcta-graduate-scheme-london-september-2027-london-2936",
+   "added": "2026-12-18"
+  },
+  {
+   "company": "Thames Water",
+   "role": "Instrumentation, Control and Automation Graduate",
+   "location": "Reading",
+   "closing": "2027-01-04",
+   "sector": "Engineering and energy",
+   "link": "https://www.gradcracker.com/hub/877/thames-water/graduate-job/88766/instrumentation-control-and-automation-graduate",
+   "added": "2026-12-18"
+  },
+  {
+   "company": "Allianz",
+   "role": "UK Rotational Scheme 2027",
+   "location": "Guildford",
+   "closing": "2027-01-31",
+   "sector": "Finance and banking",
+   "link": "https://www.brightnetwork.co.uk/graduate-jobs/allianz/uk-rotational-scheme-2027",
+   "added": "2026-12-18"
+  },
+  {
+   "company": "Clearwater Analytics",
+   "role": "Graduate Operations Analyst",
+   "location": "Edinburgh",
+   "closing": null,
+   "sector": "Finance and banking",
+   "note": "Degree in a finance-related or analytical subject.",
+   "link": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Graduate-Operations-Analyst_JR101472",
+   "added": "2026-12-18"
+  },
+  {
+   "company": "Dataiku",
+   "role": "Associate GenAI Engineer",
+   "location": "London",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Computing or data degree.",
+   "link": "https://job-boards.greenhouse.io/dataiku/jobs/6271322004",
+   "added": "2026-12-18"
+  },
+  {
+   "company": "Trading 212",
+   "role": "Graduate Transfer Operations Analyst",
+   "location": "London",
+   "closing": null,
+   "sector": "Finance and banking",
+   "note": "2:1 or above in a quantitative subject.",
+   "link": "https://jobs.ashbyhq.com/trading212/67499307-e7d7-4959-9fd3-3e68e111c2b5",
+   "added": "2026-12-18"
+  },
   {
    "company": "Allianz",
    "role": "Pricing Graduate 2027",
