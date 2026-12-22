@@ -1,6 +1,92 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "roles": [
+  {
+   "company": "NESO",
+   "role": "Graduate Power System Engineer",
+   "location": "Warwick and Wokingham",
+   "closing": null,
+   "sector": "Engineering and energy",
+   "note": "Needs a 2:2 or above.",
+   "link": "https://www.gradcracker.com/hub/1327/neso/graduate-job/83536/graduate-power-system-engineer",
+   "added": "2026-12-22"
+  },
+  {
+   "company": "Optiver",
+   "role": "Graduate ASIC Physical Design Engineer",
+   "location": "London",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Electrical, electronic or computer engineering degree, graduating 2024 to 2027.",
+   "link": "https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002",
+   "added": "2026-12-22"
+  },
+  {
+   "company": "SmartestEnergy",
+   "role": "Graduate Trading Scheme",
+   "location": "London",
+   "closing": "2027-01-31",
+   "sector": "Finance and banking",
+   "note": "Confirm sponsorship with the company before applying.",
+   "link": "https://smartestenergy.teamtailor.com/jobs/8793442-graduate-trading-scheme",
+   "added": "2026-12-22"
+  },
+  {
+   "company": "EET Fuels",
+   "role": "Graduate Electrical Engineer",
+   "location": "Ellesmere Port",
+   "closing": "2027-01-15",
+   "sector": "Engineering and energy",
+   "note": "Needs a 2:1 or above.",
+   "link": "https://www.gradcracker.com/hub/483/eet-fuels/graduate-job/85489/graduate-electrical-engineer",
+   "added": "2026-12-22"
+  },
+  {
+   "company": "Arcadis",
+   "role": "Graduate Network Modeller",
+   "location": "London and Warrington",
+   "closing": "2027-01-08",
+   "sector": "Engineering and energy",
+   "note": "Needs a 2:2 or above.",
+   "link": "https://www.gradcracker.com/hub/409/arcadis/graduate-job/87876/graduate-network-modeller",
+   "added": "2026-12-22"
+  },
+  {
+   "company": "Markel",
+   "role": "2027 Graduate Programme: Underwriting Analytics",
+   "location": "London",
+   "closing": "2027-01-08",
+   "sector": "Finance and banking",
+   "link": "https://clientsites.sanctuarygraduates.co.uk/markel2027/underwriting-analytics",
+   "added": "2026-12-22"
+  },
+  {
+   "company": "Markel",
+   "role": "2027 Graduate Programme: International Portfolio Analytics",
+   "location": "London",
+   "closing": "2027-01-08",
+   "sector": "Finance and banking",
+   "link": "https://clientsites.sanctuarygraduates.co.uk/markel2027/international-portfolio-analytics",
+   "added": "2026-12-22"
+  },
+  {
+   "company": "Markel",
+   "role": "2027 Graduate Programme: UK Insurance",
+   "location": "Leeds",
+   "closing": "2027-01-08",
+   "sector": "Finance and banking",
+   "link": "https://clientsites.sanctuarygraduates.co.uk/markel2027/uk-insurance",
+   "added": "2026-12-22"
+  },
+  {
+   "company": "AVEVA",
+   "role": "Cloud Operations and Infrastructure Graduate",
+   "location": "Derry/Londonderry",
+   "closing": "2026-12-31",
+   "sector": "Tech and data",
+   "link": "https://www.gradcracker.com/hub/202/aveva-solutions/graduate-job/88046/cloud-operations-and-infrastructure-graduate",
+   "added": "2026-12-22"
+  },
   {
    "company": "MHA",
    "role": "Tax Associate ATT/CTA (Graduate) - April 2027",
@@ -1217,6 +1303,7 @@
    "closing": null,
    "sector": "Consulting and accounting",
    "note": "Not open to anyone already on a Skilled Worker or Graduate visa. Suits current Student visa holders.",
+   "closed": true,
    "link": "https://apply.deloitte.co.uk/UKEarlyCareers/JobDetail/IT-Audit/22564",
    "added": "2026-10-29"
   },
