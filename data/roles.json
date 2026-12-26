@@ -135,6 +135,7 @@
    "closing": null,
    "sector": "Tech and data",
    "note": "Electrical, electronic or computer engineering degree, graduating 2024 to 2027.",
+   "closed": true,
    "link": "https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002",
    "added": "2026-12-22"
   },
@@ -691,6 +692,7 @@
    "location": "Winnersh",
    "closing": null,
    "sector": "Tech and data",
+   "closed": true,
    "link": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Graduate-Solutions-Business-Manager_1216762",
    "added": "2026-11-30"
   },
