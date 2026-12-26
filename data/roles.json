@@ -1,6 +1,123 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-26",
  "roles": [
+  {
+   "company": "Costain",
+   "role": "Graduate Safety, Health and Environment (SHE) Advisor",
+   "location": "Camberley and London",
+   "closing": null,
+   "sector": "Engineering and energy",
+   "link": "https://www.gradcracker.com/hub/249/costain-group/graduate-job/89266/graduate-safety-health-and-environment-she-advisor"
+  },
+  {
+   "company": "Costain",
+   "role": "Graduate Electrical Engineer",
+   "location": "Sale and Greater Manchester",
+   "closing": null,
+   "sector": "Engineering and energy",
+   "link": "https://www.gradcracker.com/hub/249/costain-group/graduate-job/89014/graduate-electrical-engineer"
+  },
+  {
+   "company": "Reply",
+   "role": "Associate AI and Software Engineer",
+   "location": "Manchester and London",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Asks for hands-on experience building AI applications, with a portfolio.",
+   "link": "https://www.gradcracker.com/hub/691/reply/graduate-job/88852/associate-ai-and-software-engineer"
+  },
+  {
+   "company": "Reply",
+   "role": "Graduate Azure Infrastructure Analyst",
+   "location": "London",
+   "closing": null,
+   "sector": "Tech and data",
+   "link": "https://www.gradcracker.com/hub/691/reply/graduate-job/89010/graduate-azure-infrastructure-analyst"
+  },
+  {
+   "company": "Reply",
+   "role": "Graduate Technical Consultant",
+   "location": "London",
+   "closing": null,
+   "sector": "Tech and data",
+   "link": "https://www.gradcracker.com/hub/691/reply/graduate-job/88362/graduate-technical-consultant"
+  },
+  {
+   "company": "Reply",
+   "role": "Graduate Software Integration Engineer",
+   "location": "London",
+   "closing": null,
+   "sector": "Tech and data",
+   "link": "https://www.gradcracker.com/hub/691/reply/graduate-job/85287/graduate-software-integration-engineer"
+  },
+  {
+   "company": "Reply",
+   "role": "Graduate Cloud Consultant",
+   "location": "London",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Needs a 2:1 in IT, computer science or a related subject.",
+   "link": "https://www.gradcracker.com/hub/691/reply/graduate-job/85286/graduate-cloud-consultant"
+  },
+  {
+   "company": "Arcadis",
+   "role": "Graduate Electrical Engineer",
+   "location": "Leeds and other offices",
+   "closing": "2027-02-05",
+   "sector": "Engineering and energy",
+   "link": "https://www.gradcracker.com/hub/409/arcadis/graduate-job/82753/graduate-electrical-engineer"
+  },
+  {
+   "company": "Arcadis",
+   "role": "Graduate Structures and Bridges Engineer",
+   "location": "Guildford and other offices",
+   "closing": "2027-02-05",
+   "sector": "Engineering and energy",
+   "link": "https://www.gradcracker.com/hub/409/arcadis/graduate-job/82614/graduate-structures-and-bridges-engineer"
+  },
+  {
+   "company": "EET Fuels",
+   "role": "Graduate Control and Instrumentation Engineer",
+   "location": "Ellesmere Port",
+   "closing": "2027-01-15",
+   "sector": "Engineering and energy",
+   "link": "https://www.gradcracker.com/hub/483/eet-fuels/graduate-job/85490/graduate-control-and-instrumentation-engineer"
+  },
+  {
+   "company": "Markel",
+   "role": "2027 Graduate Programme: London Market Underwriting",
+   "location": "London",
+   "closing": "2027-01-08",
+   "sector": "Finance and banking",
+   "link": "https://clientsites.sanctuarygraduates.co.uk/markel2027/london-market-underwriting"
+  },
+  {
+   "company": "Markel",
+   "role": "2027 Graduate Programme: London Market Claims",
+   "location": "London",
+   "closing": "2027-01-08",
+   "sector": "Finance and banking",
+   "link": "https://clientsites.sanctuarygraduates.co.uk/markel2027/london-market-claims"
+  },
+  {
+   "company": "Costain",
+   "role": "Graduate Civil Engineer",
+   "location": "Devonport (Plymouth)",
+   "closing": "2027-01-05",
+   "sector": "Engineering and energy",
+   "note": "May need security clearance with 5 years' UK residence.",
+   "link": "https://www.gradcracker.com/hub/249/costain-group/graduate-job/88886/graduate-civil-engineer"
+  },
+  {
+   "company": "Advancy",
+   "role": "Junior Consultant (Full-time)",
+   "location": "London",
+   "closing": null,
+   "sector": "Consulting and accounting",
+   "note": "Open to final-year students, postgraduates and recent graduates.",
+   "link": "https://advancy.recruitee.com/o/london-junior-consultant-fulltime",
+   "added": "2026-12-26"
+  },
   {
    "company": "NESO",
    "role": "Graduate Power System Engineer",
@@ -77,6 +194,15 @@
    "sector": "Finance and banking",
    "link": "https://clientsites.sanctuarygraduates.co.uk/markel2027/uk-insurance",
    "added": "2026-12-22"
+  },
+  {
+   "company": "Bank of England",
+   "role": "2027 Graduate Development Programme",
+   "location": "London or Leeds",
+   "closing": "2027-01-08",
+   "sector": "Finance and banking",
+   "link": "https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/jobs?keyword=%27graduate+development+programme%27&mode=location",
+   "added": "2026-12-26"
   },
   {
    "company": "AVEVA",

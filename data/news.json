@@ -476,6 +476,53 @@
   "sourceUrl": "https://www.gov.uk/government/news/buckinghamshire-new-universitys-student-sponsor-licence-revoked",
   "alsoName": "gov.uk: Students: if your education provider loses its sponsor licence",
   "alsoUrl": "https://www.gov.uk/student-sponsor-loses-licence/if-your-sponsor-loses-its-licence"
+ },
+ {
+  "id": "temporary-shortage-list-28-jobs",
+  "date": "2026-12-17",
+  "publish": "2026-12-24",
+  "topic": "Visa news",
+  "icon": "passport",
+  "image": "images/news/temporary-shortage-list-28-jobs.png",
+  "headline": "Only 28 jobs left on the Temporary Shortage List",
+  "seoTitle": "Temporary Shortage List cut to 28 jobs",
+  "description": "The Home Office has cut 32 more jobs from the Temporary Shortage List. See what changed, the 31 July 2028 end date and where to check.",
+  "summary": "The Home Office removed 32 more jobs from the Temporary Shortage List on 10 December. Only 28 are left, until 31 July 2028.",
+  "intro": "If you are hoping to work in the UK in a sponsored job below degree level, this change matters to you. On 10 December 2026 the Home Office removed 32 more jobs from the Temporary Shortage List, and only 28 are left.",
+  "sections": [
+   {
+    "h": "What's changing",
+    "p": [
+     "The Temporary Shortage List covers jobs below degree level that employers can still fill from overseas. The Home Office says nearly 200 jobs could recruit from overseas under the previous government. After this change, 28 remain.",
+     "The 32 jobs removed this time include box office assistants, equality and diversity officers and bloggers. Since July 2024, 146 jobs have been removed in total, including bar staff and bookkeepers.",
+     "The Home Office says overseas recruitment for medium-skilled jobs will only be allowed where there is clear evidence of a shortage and the sector is essential to the economy. Employers must also invest in training people already in the UK first."
+    ]
+   },
+   {
+    "h": "The key dates",
+    "list": [
+     "10 December 2026: 32 jobs removed, through a change to the Immigration Rules laid before Parliament that day.",
+     "31 July 2028: the 28 remaining jobs stay on the list until this date. Any extension depends on another review by the independent Migration Advisory Committee (MAC)."
+    ]
+   },
+   {
+    "h": "Who it affects",
+    "p": [
+     "The list matters if you are looking at sponsored jobs below degree level. Employers can only fill those jobs from overseas if they are on the list.",
+     "For the Skilled Worker visa more widely, the Home Office says the skill level has already been raised to degree level, minimum salaries have been raised to almost £42,000 and English language rules have been tightened.",
+     "The announcement does not say whether this affects people who are already sponsored in one of the removed jobs. If that is you, gov.uk or your employer can tell you more."
+    ]
+   },
+   {
+    "h": "Where to check",
+    "p": [
+     "The announcement does not list the 28 jobs that remain. If you are looking at a sponsored role below degree level, check on gov.uk that the job is still on the Temporary Shortage List.",
+     "It is also worth checking that the employer is on the register of licensed sponsors."
+    ]
+   }
+  ],
+  "sourceName": "gov.uk: Home Office news story",
+  "sourceUrl": "https://www.gov.uk/government/news/overseas-recruitment-tightened-as-government-restores-fairness-to-migration-system"
  }
-]
+ ]
 }
