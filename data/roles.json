@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "roles": [
+  {
+   "company": "Barclays",
+   "role": "2027 Customer and Digital - Data Science Graduate Programme",
+   "location": "Glasgow",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Needs a degree by June 2027.",
+   "link": "https://search.jobs.barclays/job/glasgow/2027-customer-and-digital-data-science-graduate-programme-glasgow/13015/104686572656",
+   "added": "2026-12-28"
+  },
+  {
+   "company": "Barclays",
+   "role": "2027 Customer and Digital - Data Science Graduate Programme",
+   "location": "London (Canary Wharf)",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Needs a degree by June 2027.",
+   "link": "https://search.jobs.barclays/job/london/2027-customer-and-digital-data-science-graduate-programme-london/13015/104667150160",
+   "added": "2026-12-28"
+  },
+  {
+   "company": "Vitol",
+   "role": "Early Careers 2027 - Technology",
+   "location": "London (Victoria)",
+   "closing": "2027-01-03",
+   "sector": "Tech and data",
+   "note": "Open to final-year students and recent graduates in a technical subject.",
+   "link": "https://smrtr.io/D6bhM",
+   "added": "2026-12-28"
+  },
+  {
+   "company": "Vitol",
+   "role": "Early Careers 2027 - Commercial Analyst",
+   "location": "London (Victoria)",
+   "closing": "2027-01-03",
+   "sector": "Finance and banking",
+   "note": "Open to final-year students and recent graduates.",
+   "link": "https://smrtr.io/D6bgy",
+   "added": "2026-12-28"
+  },
+  {
+   "company": "AstraZeneca",
+   "role": "R&D Graduate Programme - Data Sciences & AI",
+   "location": "Cambridge",
+   "closing": "2027-01-02",
+   "sector": "Tech and data",
+   "note": "Sponsorship is a maybe, not guaranteed. Needs a Bachelor's or Master's in a quantitative science.",
+   "link": "https://careers.astrazeneca.com/job/cambridge/research-and-development-r-and-d-graduate-programme-data-sciences-and-ai-uk/7684/104300119120",
+   "added": "2026-12-28"
+  },
+  {
+   "company": "AstraZeneca",
+   "role": "Engineering Graduate Programme",
+   "location": "Macclesfield, Liverpool and Cambridge",
+   "closing": "2027-01-02",
+   "sector": "Engineering and energy",
+   "note": "Sponsorship is a maybe, not guaranteed. Needs an accredited engineering degree from 2026 or 2027.",
+   "link": "https://careers.astrazeneca.com/job/macclesfield/engineering-graduate-programme/7684/104300119104",
+   "added": "2026-12-28"
+  },
   {
    "company": "Costain",
    "role": "Graduate Safety, Health and Environment (SHE) Advisor",
