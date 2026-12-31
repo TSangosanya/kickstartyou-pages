@@ -50,7 +50,7 @@
     .catch(() => render([]));
 
   // News page: one button per topic that has a story, in this order, with any new topic at the end.
-  const TOPICS = ['Graduate visa', 'Student visa', 'Skilled Worker visa', 'Settlement and other visas'];
+  const TOPICS = ['Graduate visa', 'Student visa', 'Skilled Worker visa', 'Other visas'];
   function filters(stories) {
     const bar = document.getElementById('news-filters');
     if (!bar) return;
