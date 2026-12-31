@@ -523,6 +523,72 @@
   ],
   "sourceName": "gov.uk: Home Office news story",
   "sourceUrl": "https://www.gov.uk/government/news/overseas-recruitment-tightened-as-government-restores-fairness-to-migration-system"
+ },
+ {
+  "id": "immigration-salary-list-closes",
+  "date": "2026-12-31",
+  "publish": "2026-12-31",
+  "topic": "Visa news",
+  "icon": "pound",
+  "image": "images/news/immigration-salary-list-closes.png",
+  "headline": "Immigration Salary List closes on 31 December 2026",
+  "seoTitle": "Immigration Salary List closes 31 December",
+  "description": "The Immigration Salary List closes on 31 December 2026. See what it did, what changes for Skilled Worker visas and what is separate for graduates.",
+  "summary": "The list that let some jobs be sponsored on a lower salary closes on 31 December. The lower rate for recent graduates is a separate rule.",
+  "intro": "If you're looking for a sponsored job in the UK, this is a change to know about. The Immigration Salary List, which let some jobs be sponsored on a lower salary, closes on 31 December 2026.",
+  "sections": [
+   {
+    "h": "What's changing",
+    "p": [
+     "The Immigration Salary List is a list of skilled jobs with lower salary requirements for the Skilled Worker visa, the main visa for sponsored jobs. It was made for jobs where the UK was short of workers.",
+     "For most jobs, you need to be paid at least £41,700 a year to get this visa. Jobs on the list could pay less, down to £33,400 for some. Once the list closes, being on it will no longer be a way to qualify on a lower salary.",
+     "Here's an example. Say a job pays £35,000, which is the normal rate for that kind of work."
+    ],
+    "list": [
+     "If the job was on the list: £35,000 was enough for the visa.",
+     "When the list closes: the same job would normally need to pay at least £41,700."
+    ]
+   },
+   {
+    "h": "The key dates",
+    "list": [
+     "31 December 2026: the Immigration Salary List closes.",
+     "1 January 2027: the change applies to visa applications that use a Certificate of Sponsorship issued from this date. This is the record an employer gives you when they sponsor you.",
+     "31 July 2028: the closing date for every job on the new Temporary Shortage List, a separate list for some jobs below graduate level."
+    ]
+   },
+   {
+    "h": "If you're a student or recent graduate",
+    "p": [
+     "There is a separate lower salary rule for some people, and it doesn't depend on this list. The gov.uk guide says you can be paid 70% of the normal rate for your job, as long as you earn at least £33,400 a year.",
+     "If you use this rule, your total stay in the UK can't be more than four years, and time already spent on a Graduate visa counts towards that.",
+     "This can apply if:"
+    ],
+    "list": [
+     "you're under 26 on the date you apply",
+     "you're in the UK on a Student visa, studying at bachelor's degree level or above",
+     "you're in the UK on a Graduate visa",
+     "you had one of those visas in the last two years"
+    ]
+   },
+   {
+    "h": "If you already have a job on the list",
+    "p": [
+     "The government says people who got a Skilled Worker visa in a job on the list between 22 July 2025 and 31 December 2026 will still be able to apply to extend their visa or change employer in these jobs. This covers jobs below graduate level.",
+     "Care workers and senior care workers have their own rules, which continue separately."
+    ]
+   },
+   {
+    "h": "Where to check",
+    "p": [
+     "The government says it will update its guidance when the changes take effect. The gov.uk Skilled Worker guide is the place to check the salary a job needs. You can read both pages using the links below."
+    ]
+   }
+  ],
+  "sourceName": "gov.uk: Explanatory memorandum, changes to the Immigration Rules (HC 791)",
+  "sourceUrl": "https://www.gov.uk/government/publications/statement-of-changes-to-the-immigration-rules-hc-791-10-december-2026/explanatory-memorandum-to-the-statement-of-changes-in-immigration-rules-hc-791-10-december-2026-accessible",
+  "alsoName": "gov.uk: Skilled Worker visa, when you can be paid less",
+  "alsoUrl": "https://www.gov.uk/skilled-worker-visa/when-you-can-be-paid-less"
  }
  ]
 }
