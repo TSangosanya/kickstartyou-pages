@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-31",
  "roles": [
   {
    "company": "Barclays",
@@ -20,6 +20,104 @@
    "note": "Needs a degree by June 2027.",
    "link": "https://search.jobs.barclays/job/glasgow/2027-customer-and-digital-data-science-graduate-programme-glasgow/13015/104686572656",
    "added": "2026-12-28"
+  },
+  {
+   "company": "Bending Spoons",
+   "role": "Team Assistant",
+   "location": "London",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Open to UK residents. Applicants elsewhere are considered case by case.",
+   "link": "https://jobs.bendingspoons.com/positions/6b1a5290d761ee0f437411ff"
+  },
+  {
+   "company": "Bending Spoons",
+   "role": "Sales and Account Manager",
+   "location": "London",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Open to UK residents. Applicants elsewhere are considered case by case.",
+   "link": "https://jobs.bendingspoons.com/positions/6b1995a7d9683cff026ab5f6"
+  },
+  {
+   "company": "Bending Spoons",
+   "role": "IT Team Assistant",
+   "location": "London",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Open to UK residents. Applicants elsewhere are considered case by case.",
+   "link": "https://jobs.bendingspoons.com/positions/6b1a5148d761ee0f437411f8",
+   "added": "2026-12-31"
+  },
+  {
+   "company": "Bending Spoons",
+   "role": "IT Support Specialist",
+   "location": "London",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Open to UK residents. Applicants elsewhere are considered case by case.",
+   "link": "https://jobs.bendingspoons.com/positions/6b198a1b0639774cf762a83f",
+   "added": "2026-12-31"
+  },
+  {
+   "company": "Bending Spoons",
+   "role": "Business Development Representative",
+   "location": "London",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Open to UK residents. Applicants elsewhere are considered case by case.",
+   "link": "https://jobs.bendingspoons.com/positions/6b19964d0639774cf762a951",
+   "added": "2026-12-31"
+  },
+  {
+   "company": "Bending Spoons",
+   "role": "Business Associate",
+   "location": "London",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Open to UK residents. Applicants elsewhere are considered case by case.",
+   "link": "https://jobs.bendingspoons.com/positions/6b295883141c9d854933e8e3",
+   "added": "2026-12-31"
+  },
+  {
+   "company": "Bending Spoons",
+   "role": "Graduate Sales and Account Manager",
+   "location": "London",
+   "closing": null,
+   "sector": "Tech and data",
+   "note": "Open to UK residents. Applicants elsewhere are considered case by case.",
+   "link": "https://jobs.bendingspoons.com/positions/6b199565d9683cff026ab5f3",
+   "added": "2026-12-31"
+  },
+  {
+   "company": "Volcore",
+   "role": "Graduate Power Trader",
+   "location": "Manchester",
+   "closing": null,
+   "sector": "Finance and banking",
+   "note": "Needs your own right to work from the start date. STEM background expected.",
+   "link": "https://www.volcore.co.uk/graduate-trader-trackr",
+   "added": "2026-12-31"
+  },
+  {
+   "company": "Newton",
+   "role": "Graduate Consultant 2027",
+   "location": "UK (at client sites; training in Oxfordshire)",
+   "closing": null,
+   "sector": "Consulting and accounting",
+   "note": "Any degree. Needs AAB at A level or equivalent.",
+   "link": "https://newton.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/35",
+   "added": "2026-12-31"
+  },
+  {
+   "company": "Castleton Commodities",
+   "role": "Commodities Trading Analyst Programme",
+   "location": "London",
+   "closing": null,
+   "sector": "Finance and banking",
+   "note": "Asks for a related internship or experience, plus Python and SQL.",
+   "link": "https://osv-cci.wd1.myworkdayjobs.com/en-US/CCICareers/job/London-UK/Commodities-Trading-Analyst-Programme--Rolling-Application-for-0-3-Years-Experience-_R1419",
+   "added": "2026-12-31"
   },
   {
    "company": "Vitol",
