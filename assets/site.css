@@ -146,6 +146,11 @@ footer.site .bottom{margin:44px 0 0;padding-top:22px;border-top:1px solid #3d374
  .rnote{font-size:13px}
 }
 
+/* news page: topic filter buttons */
+#news-filters{padding-top:36px}
+#news-filters .small{margin:14px 0 0}
+#news-featured{padding-top:20px}
+#news-earlier .cards{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
 /* news image (drawn in the page, so every story gets one automatically) */
 .newsimg{background:var(--light);border-radius:10px;aspect-ratio:1200/630;position:relative;overflow:hidden;container-type:inline-size}
 .newsimg .in{position:absolute;inset:0;padding:5% 5.5%;display:flex;gap:4%}
@@ -366,7 +371,10 @@ img.newsimg{display:block;width:100%;height:auto;object-fit:cover}
 /* phones: the News page list skips the story pictures and starts at "Latest" (the story page still shows its picture) */
 @media (max-width:700px){
  .featured>div:first-child,#news-earlier .newsimg{display:none}
- #news-featured{padding-top:28px!important}
+ #news-filters{padding-top:24px}
+ #news-filters .filters{gap:8px}
+ #news-filters .chip{font-size:14px;min-height:44px;padding:0 14px}
+ #news-featured{padding-top:16px!important}
 }
 /* phones: no corner button on the Roles page (it would sit over the Apply buttons); Home drops two repeats */
 @media (max-width:700px){

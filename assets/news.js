@@ -45,8 +45,32 @@
         // Newest publish date first; on the same day (an urgent story published early), the newer edition wins.
         .sort((a, b) => parse(b.publish) - parse(a.publish) || b.date.localeCompare(a.date));
       render(stories);
+      filters(stories);
     })
     .catch(() => render([]));
+
+  // News page: one button per topic that has a story, in this order, with any new topic at the end.
+  const TOPICS = ['Graduate visa', 'Student visa', 'Skilled Worker visa', 'Settlement and other visas'];
+  function filters(stories) {
+    const bar = document.getElementById('news-filters');
+    if (!bar) return;
+    const used = [...new Set(stories.map((s) => s.topic))];
+    const topics = TOPICS.filter((t) => used.includes(t)).concat(used.filter((t) => !TOPICS.includes(t)));
+    if (topics.length < 2) return;
+    const row = bar.querySelector('.filters');
+    row.innerHTML = ['All', ...topics].map((t, n) =>
+      `<button type="button" class="chip" data-topic="${n ? esc(t) : ''}" aria-pressed="${!n}">${esc(t)}</button>`).join('');
+    bar.hidden = false;
+    row.addEventListener('click', (ev) => {
+      const chip = ev.target.closest('.chip');
+      if (!chip) return;
+      row.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+      const list = stories.filter((s) => !chip.dataset.topic || s.topic === chip.dataset.topic);
+      render(list);
+      bar.querySelector('[role="status"]').textContent = `${list.length} ${list.length === 1 ? 'story' : 'stories'}`;
+    });
+    bar.querySelector('[role="status"]').textContent = `${stories.length} stories`;
+  }
 
   function render(stories) {
     const latest = stories[0];
