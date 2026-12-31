@@ -367,7 +367,7 @@
      ],
      "list": [
       "Open the register page on gov.uk.",
-      "Choose View online, or download the list as a spreadsheet (a CSV file).",
+      "Download the list (a CSV file) and open it in Excel or Google Sheets. \"View online\" only shows the first 1,000 lines.",
       "Search for the employer's name.",
       "Check the category of workers they are licensed to sponsor and their sponsorship rating, which the list also shows."
      ]
