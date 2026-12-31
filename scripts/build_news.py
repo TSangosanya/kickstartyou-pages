@@ -82,6 +82,9 @@ def page(s):
 <div><span class="lab">{e(s["topic"])}</span><div class="hl">{e(s["headline"])}</div></div></div>
 <div class="r"><div class="circ"><svg viewBox="0 0 24 24" fill="none" stroke="#4b1e78" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{icon}</svg></div></div></div></div>'''
     body = '\n'.join(section(x) for x in s['sections'])
+    # The gov.uk links sit under one "Where to check" heading: the story's own if it ends with one.
+    own_check = s['sections'][-1]['h'].strip().lower() == 'where to check'
+    check_heading = '' if own_check else '<h2>Where to check</h2>\n'
     return f'''<!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -127,8 +130,7 @@ def page(s):
 <div class="body">
 <p class="intro-p">{e(s["intro"])}</p>
 {body}
-<h2>Where to check</h2>
-<p>Read the official details: <a href="{e(s["sourceUrl"])}" target="_blank" rel="noopener">{e(s["sourceName"])}</a>{also}</p>
+{check_heading}<p>Read the official details: <a href="{e(s["sourceUrl"])}" target="_blank" rel="noopener">{e(s["sourceName"])}</a>{also}</p>
 </div>
 <p class="note">This isn't immigration advice. For your own situation, check gov.uk or a regulated immigration adviser.</p>
 <div class="row" style="margin-top:20px"><a class="btn btn-green" target="_blank" rel="noopener" href="{share}">Share on WhatsApp</a><a class="btn" style="border-color:var(--purple);color:var(--purple)" href="../">More news</a></div>
