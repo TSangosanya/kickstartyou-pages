@@ -302,16 +302,6 @@
    "added": "2026-12-22"
   },
   {
-   "company": "SmartestEnergy",
-   "role": "Graduate Trading Scheme",
-   "location": "London",
-   "closing": "2027-01-31",
-   "sector": "Finance and banking",
-   "note": "Confirm sponsorship with the company before applying.",
-   "link": "https://smartestenergy.teamtailor.com/jobs/8793442-graduate-trading-scheme",
-   "added": "2026-12-22"
-  },
-  {
    "company": "EET Fuels",
    "role": "Graduate Electrical Engineer",
    "location": "Ellesmere Port",
@@ -1565,16 +1555,6 @@
    "added": "2026-10-29"
   },
   {
-   "company": "AlphaSights",
-   "role": "Associate, Client Service, English Speaker, 2027",
-   "location": "London",
-   "closing": null,
-   "sector": "Other",
-   "note": "Asks for a 2:1 and relevant internship experience.",
-   "link": "https://www.alphasights.com/careers/open-roles?gh_jid=7960145",
-   "added": "2026-10-29"
-  },
-  {
    "company": "Macquarie",
    "role": "2027 Financial Management, People & Engagement Graduate Programme",
    "location": "London",
@@ -2250,6 +2230,7 @@
    "location": "London, Sutton",
    "closing": null,
    "sector": "Consulting and accounting",
+   "closed": true,
    "link": "https://forvismazarsuk.wd107.myworkdayjobs.com/en-GB/FM_1"
   },
   {
