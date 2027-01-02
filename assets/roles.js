@@ -17,7 +17,8 @@
     .catch(() => {
       const msg = '<tr><td colspan="5" class="empty">The roles could not load. Please refresh the page.</td></tr>';
       if (soonBody) soonBody.innerHTML = msg;
-      if (allBody) allBody.innerHTML = msg;
+      // The Roles page already has every open role written in it, so show those instead of an error
+      if (allBody) allBody.classList.remove('prebuilt');
     });
 
   function start(data) {
@@ -97,6 +98,7 @@
       $('count').textContent = list.length
         ? `Showing ${from + 1} to ${from + shown.length} of ${list.length} ${list.length === 1 ? 'role' : 'roles'}`
         : 'Showing 0 roles';
+      allBody.classList.remove('prebuilt');
       allBody.innerHTML = shown.map(row).join('');
       $('empty').hidden = list.length > 0;
       $('endmore').hidden = !list.length || st.page !== pages; // under the last page, for people who looked through everything

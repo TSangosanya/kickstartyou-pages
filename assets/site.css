@@ -112,6 +112,10 @@ footer.site .bottom{margin:44px 0 0;padding-top:22px;border-top:1px solid #3d374
 .urgent{display:block;font-size:14px;color:#8a3b00;font-weight:600}
 .rnote{display:block;margin-top:6px;font-size:14px;color:var(--muted)}
 .empty{padding:36px 20px;text-align:center}
+/* Roles page: every open role is in the page for search engines; until roles.js loads, show only the first page of them */
+@media (scripting:enabled){.prebuilt tr:nth-child(n+11){display:none}}
+@media (scripting:enabled) and (max-width:1023px){.prebuilt tr:nth-child(n+9){display:none}}
+@media (scripting:enabled) and (max-width:700px){.prebuilt tr:nth-child(n+6){display:none}}
 .howto{margin-bottom:22px;border:2px solid var(--lav2);border-radius:12px;padding:0 20px}
 .howto summary{cursor:pointer;font-weight:700;color:var(--purple);padding:14px 0;min-height:48px;box-sizing:border-box}
 .howto ul{margin:0 0 16px;padding-left:22px}
