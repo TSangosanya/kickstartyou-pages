@@ -1514,6 +1514,7 @@
    "closing": null,
    "sector": "Consulting and accounting",
    "note": "Not open to Graduate visa holders. Suits current Student visa holders.",
+   "closed": true,
    "link": "https://eycareers.ambertrack.global/earlycareers2027/CandidateLogin.aspx?LAYER1=Graduate&LAYER2=Assurance&LAYER3=Audit&LAYER4=Reading&LAYER5=September+2027"
   },
   {
@@ -1523,6 +1524,7 @@
    "closing": null,
    "sector": "Consulting and accounting",
    "note": "Not open to Graduate visa holders. Suits current Student visa holders.",
+   "closed": true,
    "link": "https://eycareers.ambertrack.global/earlycareers2027/CandidateLogin.aspx?LAYER1=Graduate&LAYER2=Tax&LAYER3=Tax&LAYER4=Reading&LAYER5=September+2027"
   },
   {
@@ -1532,6 +1534,7 @@
    "closing": null,
    "sector": "Consulting and accounting",
    "note": "Not open to Graduate visa holders. Suits current Student visa holders.",
+   "closed": true,
    "link": "https://eycareers.ambertrack.global/earlycareers2027/CandidateLogin.aspx?LAYER1=Graduate&LAYER2=Assurance&LAYER3=Technology+Risk&LAYER4=London&LAYER5=August+2027"
   },
   {
@@ -1541,6 +1544,7 @@
    "closing": null,
    "sector": "Consulting and accounting",
    "note": "Not open to Graduate visa holders. Suits current Student visa holders.",
+   "closed": true,
    "link": "https://eycareers.ambertrack.global/earlycareers2027/CandidateLogin.aspx?LAYER1=Graduate&LAYER2=Assurance&LAYER3=Technology+Risk&LAYER4=London&LAYER5=September+2027"
   },
   {
@@ -1601,6 +1605,7 @@
    "closing": null,
    "sector": "Consulting and accounting",
    "note": "Not open to Graduate visa holders. Suits current Student visa holders.",
+   "closed": true,
    "link": "https://eycareers.ambertrack.global/earlycareers2027/CandidateLogin.aspx?LAYER1=Graduate&LAYER2=Tax&LAYER3=Tax&LAYER4=London&LAYER5=September+2027",
    "added": "2026-10-29"
   },
@@ -1611,6 +1616,7 @@
    "closing": null,
    "sector": "Consulting and accounting",
    "note": "Must qualify for the New Entrant salary rate for three years.",
+   "closed": true,
    "link": "https://eycareers.ambertrack.global/earlycareers2027/CandidateLogin.aspx?LAYER1=Graduate&LAYER2=EY-Parthenon&LAYER3=Technology&LAYER4=London&LAYER5=September+2027",
    "added": "2026-10-29"
   },
@@ -1621,6 +1627,7 @@
    "closing": null,
    "sector": "Consulting and accounting",
    "note": "Must qualify for the New Entrant salary rate for three years.",
+   "closed": true,
    "link": "https://eycareers.ambertrack.global/earlycareers2027/CandidateLogin.aspx?LAYER1=Graduate&LAYER2=EY-Parthenon&LAYER3=Operational+Research&LAYER4=London&LAYER5=September+2027",
    "added": "2026-10-29"
   },
@@ -1631,6 +1638,7 @@
    "closing": null,
    "sector": "Consulting and accounting",
    "note": "Must qualify for the New Entrant salary rate for three years.",
+   "closed": true,
    "link": "https://eycareers.ambertrack.global/earlycareers2027/CandidateLogin.aspx?LAYER1=Graduate&LAYER2=EY-Parthenon&LAYER3=Operations&LAYER4=London&LAYER5=September+2027",
    "added": "2026-10-29"
   },
@@ -1641,6 +1649,7 @@
    "closing": null,
    "sector": "Consulting and accounting",
    "note": "Must be under 26 when applying.",
+   "closed": true,
    "link": "https://eycareers.ambertrack.global/earlycareers2027/CandidateLogin.aspx?LAYER1=Graduate&LAYER2=Assurance&LAYER3=Forensic+Services&LAYER4=London&LAYER5=September+2027",
    "added": "2026-10-29"
   },
