@@ -872,6 +872,7 @@
    "closing": null,
    "sector": "Consulting and accounting",
    "note": "Needs a 2:1 degree and three B grades at A level.",
+   "closed": true,
    "link": "https://xeinadin.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN2565",
    "added": "2026-12-03"
   },
