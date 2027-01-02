@@ -27,12 +27,13 @@ def row(x, updated):
     top = '<span class="tag new">Top pick</span><br>' if x.get('added') and x['added'] >= updated else ''
     sector = f'<br><span class="tag">{e(x["sector"])}</span>' if x.get('sector') else ''
     note = f'<span class="rnote">{e(x["note"])}</span>' if x.get('note') else ''
+    offers = ' <span class="tag offers">Advert offers sponsorship</span>' if x.get('offers') else ''
     if x.get('closing'):
         closing = f'<b>{datetime.date.fromisoformat(x["closing"]):%d %b %Y}</b>'
     else:
         closing = '<b>No closing date</b><br><span class="tag">Apply early</span>'
     return (f'<tr><td class="co">{top}<b>{e(x["company"])}</b></td>'
-            f'<td>{e(x["role"])}{sector}{note}</td><td>{e(x["location"])}</td>'
+            f'<td>{e(x["role"])}{sector}{offers}{note}</td><td>{e(x["location"])}</td>'
             f'<td style="white-space:nowrap">{closing}</td>'
             f'<td class="ap"><a class="btn btn-purple btn-sm" target="_blank" rel="noopener" href="{e(x["link"])}"'
             f' data-apply data-company="{e(x["company"])}" data-role="{e(x["role"])}">Apply</a></td></tr>')

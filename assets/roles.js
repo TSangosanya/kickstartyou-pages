@@ -51,7 +51,7 @@
       : '<b>No closing date</b><br><span class="tag">Apply early</span>';
     const row = (x) => `<tr class="${x.closed ? 'closed' : ''}">
 <td class="co">${x.isNew && !x.closed ? '<span class="tag new">Top pick</span><br>' : ''}<b>${esc(x.company)}</b></td>
-<td>${esc(x.role)}${x.sector ? `<br><span class="tag">${esc(x.sector)}</span>` : ''}${x.note ? `<span class="rnote">${esc(x.note)}</span>` : ''}</td>
+<td>${esc(x.role)}${x.sector ? `<br><span class="tag">${esc(x.sector)}</span>` : ''}${x.offers ? ' <span class="tag offers">Advert offers sponsorship</span>' : ''}${x.note ? `<span class="rnote">${esc(x.note)}</span>` : ''}</td>
 <td>${esc(x.location)}</td>
 <td style="white-space:nowrap">${dateCell(x)}</td>
 <td class="ap">${x.closed ? '' : `<a class="btn btn-purple btn-sm" target="_blank" rel="noopener" href="${esc(x.link)}" data-apply data-company="${esc(x.company)}" data-role="${esc(x.role)}">Apply</a>`}</td></tr>`;
